@@ -61,7 +61,7 @@ public class Satheesha {
 		{
 			greatest=a;
 		}
-		else if((b>=c)&&(b>=c))
+		else if((b>=c)&&(b>=a))
 		{
 			greatest=b;
 		}
